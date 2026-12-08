@@ -1,0 +1,33 @@
+#technova{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    #nav{
+    background-color: rgb(2, 2, 25);
+    height: 40px;
+    
+    #tech{
+        color: rgb(0, 179, 255);
+        padding-left: 40px;
+        font-size: large;
+        font-weight: bold;
+        
+    }
+    .abc{
+        color: white;
+        margin-left: 40px;
+        font-size: small;
+
+    }
+    
+    .get{
+        color: black;
+        background-color: rgb(2, 184, 244);
+        border-radius: 5px;
+        height: 30px;
+        width: 60px;
+        font-size: small;
+        margin-left: 30px;
+    }
+
+
+}
+}
