@@ -2,20 +2,28 @@
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     #nav{
     background-color: rgb(2, 2, 25);
-    height: 40px;
+    height: 50px;
+    margin-bottom: 0px;
+    
+
     
     #tech{
         color: rgb(0, 179, 255);
-        padding-left: 40px;
-        font-size: large;
+        padding-left: 80px;
+        font-size: larger;
         font-weight: bold;
-        
+      
+         
     }
+
     .abc{
         color: white;
-        margin-left: 40px;
-        font-size: small;
+        margin-left: 20px;
+        font-size: medium;
+    }
 
+    a:hover{
+        color: rgb(144, 199, 235);
     }
     
     .get{
@@ -23,10 +31,59 @@
         background-color: rgb(2, 184, 244);
         border-radius: 5px;
         height: 30px;
-        width: 60px;
+        width: 100px;
         font-size: small;
-        margin-left: 30px;
+        margin-left: 400px;
+        position: absolute;
+        text-align: center;
     }
+}
+#header{
+    background-color: rgb(11, 11, 121);
+    height: 500px;
+    width: 1280px;
+    margin-top: 0px;
+.bcd{
+    margin-left: 80px;
+    color: white;
+    font-size: bold;
+    padding-top: 100px;
+  
+}
+
+.tec{
+    color: rgb(57, 185, 250);
+    font-size: bold;
+     
+}
+
+.we{
+  margin-left: 80px;
+  color: white;
+  font-size: small;
+
+}
+
+.es{
+    margin-left: 80px;
+    color: black;
+    height: 30px;
+    width: 150px;
+    text-align: center;
+    background-color:rgb(2, 184, 244);
+    font-size: small;
+    border-radius: 5px;
+ 
+}
+
+
+}
+
+
+
+
+.service-grid{
+    display: grid;
 
 
 }
