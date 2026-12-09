@@ -176,10 +176,13 @@ img{
     background-color: #081d63;
     display: grid;
     top: 40px;
-    left: 40px;
+    left: 60px;
 }
 .about{
     display: grid;
+    grid-template-columns: auto auto;
+    width: 1190px;
+    height: 300px;
 
 }
 
@@ -190,7 +193,7 @@ img{
     height: 100px;
     display: grid;
     position: absolute;
-    top: 50px;
+    top: 70px;
     left: 120px;
 }
 
@@ -221,7 +224,7 @@ img{
     font-size: small;
     border-radius: 5px;
     position: absolute;
-         top: 260%;
+         top: 250%;
       display: grid;
         text-align: center;
          justify-content: center;
@@ -229,5 +232,136 @@ img{
         align-items: center;
 
 }
+.op{
+    width: 1190px;
+    height: 600px;
+    background-color: lab(83.69% -0.46 -1.85 / 0.57);
+}
 
+.center{
+    text-align: center;
+    padding-top: 40px;
+}
+.center p{
+    color: gray;
+    font-size: small;
+}
 
+.grid-cont{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+     padding-top: 20px;
+  padding:65px;
+}
+
+.p-card{
+     height: 200px;
+    width: 260px;
+    background-color: rgba(85, 184, 237, 0.759);
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 20px;
+    padding: 30px;
+    position: relative;
+     overflow: hidden;
+ 
+}
+
+.p-img {
+    position: absolute;
+    height: 160px;
+    width:100px ;
+    justify-content: center;
+    border: 1px solid#e2e8f0;
+    align-items: center;
+   
+}
+
+.p1{
+    background-color: #fff;
+}
+.p2{
+    background-color: #fff;
+}
+
+.p3{
+    background-color: #fff;
+}
+
+.p-body{
+    padding: 20px;
+}
+.p-body p{
+    font-size: 14px;
+    margin-top: 8px;
+    line-height: 1.5;
+    color: gray;
+}
+
+.inf{
+        background: #0b1220;
+        color: #ffffff;
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        justify-content: space-around;
+        align-items: center;
+        padding: 50px 80px;
+        text-align: center;
+    }
+    .inf h2{
+        color: #38bdf8;
+        font-size: 36px;
+    }
+    .cent{
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .flex-cent{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 25px;
+    }
+    .cent h2{
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    .cent p{
+        color: #64748b;
+    }
+    .r-card{
+        flex: 1 1 30%;
+        min-width: 250px;
+        padding: 25px;
+        border-radius: 10px;
+        background: #f1f5fa;
+    }
+
+    .r-card p{
+         color: #527f8a;
+         font-size: 14px;
+         line-height: 1.6;
+    }
+    .r-card h4{
+         margin-top: 15px;
+    }
+    .r-card span{
+        color: #64748b;
+        font-size: 14px;
+    }
+    .cr{
+        display: flex;
+        gap: 50px;
+    }
+    .cr-le{
+        flex: 1;
+    }
+    .cr-l h3{
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    .cr-l p{
+        line-height: 1.7;
+        margin: 10px 0;
+        color: #64748b;
+    }
