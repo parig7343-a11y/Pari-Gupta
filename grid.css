@@ -258,7 +258,7 @@ img{
 .p-card{
      height: 200px;
     width: 260px;
-    background-color: rgba(85, 184, 237, 0.759);
+    background-color: white;
     border-radius: 10px;
     text-align: center;
     margin-left: 20px;
@@ -268,29 +268,19 @@ img{
  
 }
 
-.p-img {
-    position: absolute;
-    height: 160px;
-    width:100px ;
+.p-img{
+    height: 90px;
+    display: grid;
     justify-content: center;
-    border: 1px solid#e2e8f0;
     align-items: center;
-   
+    font-size: 55px;
 }
 
-.p1{
-    background-color: #fff;
-}
-.p2{
-    background-color: #fff;
-}
 
-.p3{
-    background-color: #fff;
-}
 
 .p-body{
     padding: 20px;
+    font-size: small;
 }
 .p-body p{
     font-size: 14px;
@@ -315,16 +305,18 @@ img{
     }
     .cent{
         text-align: center;
-        margin-bottom: 25px;
+        margin-bottom:30px;
+        height: 120px;
     }
-    .flex-cent{
+    .grid-cent{
         display: grid;
         grid-template-columns: auto auto auto;
         gap: 25px;
+        margin-bottom: 70px;
     }
     .cent h2{
         font-size: 25px;
-        margin-bottom: 10px;
+        margin-bottom: 25px;
     }
     .cent p{
         color: #64748b;
@@ -365,3 +357,135 @@ img{
         margin: 10px 0;
         color: #64748b;
     }
+
+    #contact{
+        height: 600px;
+        width: 1190px;
+        background-color: lab(83.69% -0.46 -1.85 / 0.57);;
+    }
+
+    .cu{
+        text-align: center;
+    padding-top: 40px;
+    }
+    .lu{
+        color: gray;
+    }
+
+    .template{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+   .git{
+    margin-left: 60px;
+    
+   } 
+
+   .ad{
+    color: gray;
+    font-size: small;
+   }
+
+   .type{
+    margin-top: 20px;
+    border: darkgray;
+    margin-right: 60px;
+   }
+
+   .name{
+    width: 400px;
+    height: 40px;
+    color: gray;
+    border-radius: 5px;
+     background-color: #fff;
+    text-align: justify;
+   }
+
+   .message{
+     width: 400px;
+    height: 100px;
+    color: gray;
+    border-radius: 5px;
+     background-color: #fff;
+    text-align: left;
+   
+   }
+
+   .send{
+     width: 400px;
+    height: 40px;
+    color: gray;
+    border-radius: 5px;
+     background-color: #05355f;
+    text-align: center;
+     justify-content: center;
+        cursor: pointer;
+        display: grid;
+        align-items: center;
+   }
+
+  #footer{
+    margin-top: 60px;
+    height: 300px;
+    width: 1190px;
+    background-color: #03142c;
+    display: grid;
+    grid-template-columns:  auto auto auto auto;
+  } 
+
+  .nova{
+    margin-left: 60px;
+    margin-top: 30px;
+  }
+
+  .ova{
+    color: #06b3fd;
+  }
+.cid{
+    color: whitesmoke;
+    font-size: small
+}
+
+.quick{
+    margin-left:20px ;
+     margin-top: 30px;
+}
+
+.ql{
+   color: #06b3fd; 
+}
+.hast{
+      color: whitesmoke;
+    font-size: small
+}
+
+.service{
+    margin-left: -70px;
+     margin-top: 30px;
+}
+.ss{
+   color: #06b3fd;  
+}
+
+.wd{
+      color: whitesmoke;
+    font-size: small
+}
+.follow{
+
+     margin-top: 30px;
+}
+
+.fu{
+   color: #06b3fd;   
+}
+.ifl{
+        color: whitesmoke;
+    font-size: small
+}
+
+.allright{
+    color: gray;
+    text-align: center;
+}
