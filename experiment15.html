@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="card">
+
+        <h2>Old Heading</h2>
+
+        <p>Old Paragraph</p>
+
+    </div>
+
+    <script>
+
+        let card = document.getElementById("card");
+
+        let heading = card.querySelector("h2");
+
+        let paragraph = card.querySelector("p");
+
+        heading.innerText = "Welcome to My Card";
+
+        paragraph.innerText = "This is updated paragraph.";
+
+        card.style.backgroundColor = "lightblue";
+
+        card.style.padding = "20px";
+
+    </script>
+</body>
+</html>

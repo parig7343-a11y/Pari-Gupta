@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student = {
+            name: "Pari",
+            marks: [80, 90, 85],
+            total: 0
+        };
+
+        for (let i = 0; i < student.marks.length; i++) {
+
+            document.write(
+                "Subject " + (i + 1) + ": " +
+                student.marks[i] + "<br>"
+            );
+
+            student.total += student.marks[i];
+        }
+
+        document.write("Name: " + student.name + "<br>");
+        document.write("Total Marks: " + student.total);
+    </script>
+</body>
+</html>
