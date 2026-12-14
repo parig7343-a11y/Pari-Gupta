@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive footer</title>
+    <style>
+        .footer{
+            background-color: gray;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 25px;
+        }
+        .section{
+            width: 30%;
+            text-align:center;
+        }
+        @media(max-width:768px){
+            .footer{
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .section{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <footer class="footer">
+        <div class="section">
+            <h2>About Us</h2>
+            <p>We are learning HTML and CSS.</p>
+        </div>
+        <div class="section">
+            <h2>Quick Links</h2>
+            <p>Home</p>
+            <p>Services</p>
+        </div>
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Email:desktop@gmail.com</p>
+            <p>Phone:8987945515</p>
+        </div>
+    </footer>
+</body>
+</html>
